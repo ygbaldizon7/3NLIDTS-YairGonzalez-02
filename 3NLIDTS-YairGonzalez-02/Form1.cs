@@ -16,5 +16,22 @@ namespace _3NLIDTS_YairGonzalez_02
         {
             InitializeComponent();
         }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnAceptar_Click(object sender, EventArgs e)
+        {
+            string nombre = tbNombre.Text;
+            MessageBox.Show("Bienvenido "+nombre,"Nombre del usuario",
+                MessageBoxButtons.OK,MessageBoxIcon.Information);
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }
